@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h2>E-LEARNING</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="profile.html">Profile</a>
+  </nav>
+</header>
+
+<h1 class="page-title">Available Courses</h1>
+
+<div class="course-container">
+
+  <!-- Web Development -->
+  <div class="course-card">
+    <img src="assets/course1.jpg">
+    <h3>Web Development</h3>
+    <p>HTML, CSS, JavaScript</p>
+
+    <iframe 
+      src="https://www.youtube.com/embed/UB1O30fR-EE"
+      allowfullscreen>
+    </iframe>
+
+    <button onclick="enroll('Web Development')" class="btn">
+      Enroll Now
+    </button>
+  </div>
+
+  <!-- Python Programming -->
+  <div class="course-card">
+    <img src="assets/course2.jpg">
+    <h3>Python Programming</h3>
+    <p>Beginner to Advanced</p>
+
+    <iframe 
+      src="https://www.youtube.com/embed/_uQrJ0TkZlc"
+      allowfullscreen>
+    </iframe>
+
+    <button onclick="enroll('Python Programming')" class="btn">
+      Enroll Now
+    </button>
+  </div>
+
+  <!-- NEW COURSE -->
+  <div class="course-card">
+    <img src="assets/course3.jpg">
+    <h3>Data Structures & Algorithms</h3>
+    <p>Arrays, Trees, Graphs</p>
+
+    <iframe 
+      src="https://www.youtube.com/embed/B31LgI4Y4DQ"
+      allowfullscreen>
+    </iframe>
+
+    <button onclick="enroll('DSA')" class="btn">
+      Enroll Now
+    </button>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
